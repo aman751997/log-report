@@ -1,0 +1,28 @@
+{
+    "id": "72f335a6-7b28-4abb-a80f-b6dda17b469e",
+    "started_at": "2026-07-09T00:12:57.679036",
+    "finished_at": "2026-07-09T00:13:04.889592",
+    "n_total_trials": 1,
+    "stats": {
+        "n_trials": 1,
+        "n_errors": 1,
+        "evals": {
+            "oracle__adhoc": {
+                "n_trials": 0,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {},
+                "exception_stats": {
+                    "RewardFileNotFoundError": [
+                        "log-report__EFiK9kF"
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "id": "7027728b-8424-4825-a607-79ec41285f2b",
+    "started_at": "2026-07-09T00:27:17.620597",
+    "finished_at": "2026-07-09T00:27:23.360632",
+    "n_total_trials": 1,
+    "stats": {
+        "n_trials": 1,
+        "n_errors": 0,
+        "evals": {
+            "nop__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "log-report__MT25Bet"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        }
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "id": "7a3d6061-6d25-4f77-bc5a-a1ed6ccc2566",
+    "started_at": "2026-07-09T00:13:08.059539",
+    "finished_at": "2026-07-09T00:13:13.763010",
+    "n_total_trials": 1,
+    "stats": {
+        "n_trials": 1,
+        "n_errors": 1,
+        "evals": {
+            "nop__adhoc": {
+                "n_trials": 0,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {},
+                "exception_stats": {
+                    "RewardFileNotFoundError": [
+                        "log-report__f2GZXj3"
+                    ]
+                }
+            }
+        }
+    }
+}
